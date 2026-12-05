@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskBlock - To Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="cartao">
+    <h1 class="titulo-pagina">TaskBlock</h1>
+
+    <p id="dono" class="dono"></p>
+
+    <!-- Formulário de cadastro -->
+    <form id="form-tarefa" class="formulario">
+      <input
+        id="campo-titulo"
+        class="campo"
+        type="text"
+        placeholder="O que o grupo precisa fazer?"
+        autocomplete="off"
+      >
+
+      <select id="campo-prioridade" class="campo">
+        <option value="baixa">Baixa</option>
+        <option value="media" selected>Média</option>
+        <option value="alta">Alta</option>
+      </select>
+
+      <button type="submit" class="botao-adicionar">
+        Adicionar
+      </button>
+    </form>
+
+    <!-- Avisos -->
+    <p id="aviso" class="aviso"></p>
+
+    <!-- Painel de indicadores -->
+    <section class="painel-contadores">
+      <div class="indicador">
+        <span>Total de tarefas</span>
+        <strong id="total-tarefas">0</strong>
+      </div>
+
+      <div class="indicador">
+        <span>Pendentes</span>
+        <strong id="tarefas-pendentes">0</strong>
+      </div>
+
+      <div class="indicador">
+        <span>Concluídas</span>
+        <strong id="tarefas-concluidas">0</strong>
+      </div>
+    </section>
+
+    <!-- Lista de tarefas -->
+    <ul id="lista-tarefas" class="lista"></ul>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    Feito por: Eduardo Junior e João Gieseler.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
